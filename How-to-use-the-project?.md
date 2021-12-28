@@ -3,6 +3,15 @@
 1. Download The project.
 2. Run in class "main" the function "my_check".
 
+Then the following window will open:
+![unknown](https://user-images.githubusercontent.com/93255163/147607892-d2ee1d74-6ec1-456f-91ea-fa0a90c47c09.png)
 
+As you can see, on the right side of the screen there is a main menu with buttons. By pressing the button, the program will perform the required action.
+
+For example, by clicking on "Shortest Path" we get:
 
 ![unknown](https://user-images.githubusercontent.com/93255163/147607892-d2ee1d74-6ec1-456f-91ea-fa0a90c47c09.png)
+
+Or by clicking on "TSP" we get:
+
+![un555555555own](https://user-images.githubusercontent.com/93255163/147608619-6efe6e79-6bd5-497e-8423-3cdd694628f8.png)
