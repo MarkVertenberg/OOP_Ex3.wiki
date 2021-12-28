@@ -4,9 +4,9 @@
 
 ![unknoDDDDwn](https://user-images.githubusercontent.com/93255163/147609707-44b6c311-3aa4-4b32-8a4f-4c0c77df6828.png)
 
-**Illustration 2 - Screenshot of the Ex3_main program (check2 function) that displays a graph with 47 vertices**
+**Illustration 2 - Screenshot of the Ex3_main program (check2 function) that displays a graph with 47 vertices.**
 
-![RRRRRRRRRRRRRRR](https://user-images.githubusercontent.com/93255163/147609820-c1ec1544-6631-4160-b6f4-4930841a97f0.png)
+![unk12wn](https://user-images.githubusercontent.com/93255163/147610146-1e56723b-d6a2-4f1e-8bbe-93e10b3ff8d7.png)
 
 **Project Running Results (Python):**
 
@@ -19,6 +19,10 @@
 **Specifications of the computer on which the tests were performed:**
 
 ![צילום JJJJJJJJJJJJJJJJJJ7](https://user-images.githubusercontent.com/93255163/147609264-739d677c-9e13-4c42-95d0-f503ae4a6f01.png)
+
+
+
+
 
 **Comparison:**
 
