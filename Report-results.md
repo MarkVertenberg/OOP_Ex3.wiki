@@ -12,13 +12,25 @@ According to the data shown in the tables above, it can be said that the project
 
 **What has improved?** (In relation to the "[OOP_Ex2](https://github.com/AlinaZahozi/OOP_Ex2)" project written in JAVA.)
 
-- 
-- pp
-- ppp
+- "shortest path" function on graph with 1,000 nodes.
+- "shortest path" function on graph with 10,000 nodes.
+- "shortest path" function on graph with 100,000 nodes.
+- "shortest path" function on graph with 1,000,000 nodes.
+- "TSP" function on graph with 1,000 nodes.
+- "TSP" function on graph with 10,000 nodes.
+- "load" function on graph with 10,000 nodes.
+- "load" function on graph with 100,000 nodes.
+- "load" function on graph with 1,000,000 nodes.
 
 **What has become less effective?** (In relation to the "[OOP_Ex2](https://github.com/AlinaZahozi/OOP_Ex2)" project written in JAVA.)
 
-- p
-- pp
-- ppp
+- "center" function on graph with 1,000 nodes.
+- "center" function on graph with 10,000 nodes.
+- "center" function on graph with 100,000 nodes.
+- "center" function on graph with 1,000,000 nodes.
+- "load" function on graph with 1,000 nodes.
+- "save" function on graph with 1,000 nodes.
+- "save" function on graph with 10,000 nodes.
+- "save" function on graph with 100,000 nodes.
+- "save" function on graph with 1,000,000 nodes.
 
