@@ -17,3 +17,7 @@ For example, by clicking on "Shortest Path" we get:
 Or by clicking on "TSP" we get:
 
 ![un555555555own](https://user-images.githubusercontent.com/93255163/147608619-6efe6e79-6bd5-497e-8423-3cdd694628f8.png)
+
+Or by clicking on "Center" we get:
+
+![unkyyyyyyyyyyyyyyyyyyyyyynown](https://user-images.githubusercontent.com/93255163/147609071-f67def87-8dab-4045-b5b3-8b778d9d2c5d.png)
