@@ -12,25 +12,25 @@ According to the data shown in the tables above, it can be said that the project
 
 **What has improved?** (In relation to the "[OOP_Ex2](https://github.com/AlinaZahozi/OOP_Ex2)" project written in JAVA.)
 
-- "shortest path" function on graph with 1,000 nodes.
-- "shortest path" function on graph with 10,000 nodes.
-- "shortest path" function on graph with 100,000 nodes.
-- "shortest path" function on graph with 1,000,000 nodes.
-- "TSP" function on graph with 1,000 nodes.
-- "TSP" function on graph with 10,000 nodes.
-- "load" function on graph with 10,000 nodes.
-- "load" function on graph with 100,000 nodes.
-- "load" function on graph with 1,000,000 nodes.
+- "shortest path" function on graph with 1,000 nodes (0.056s compared to 0.173s).
+- "shortest path" function on graph with 10,000 nodes (0.128s compared to 1.705s).
+- "shortest path" function on graph with 100,000 nodes (1.372s compared to a time greater than 5 minutes).
+- "shortest path" function on graph with 1,000,000 nodes (11.804s compared to a time greater than 5 minutes).
+- "TSP" function on graph with 1,000 nodes (0.133s compared to a time greater than 5 minutes).
+- "TSP" function on graph with 10,000 nodes (8.628s compared to a time greater than 5 minutes).
+- "load" function on graph with 10,000 nodes (0.002s compared to 0.003s).
+- "load" function on graph with 100,000 nodes (0.002s compared to 0.004s).
+- "load" function on graph with 1,000,000 nodes (0.002s compared to 0.005s).
 
 **What has become less effective?** (In relation to the "[OOP_Ex2](https://github.com/AlinaZahozi/OOP_Ex2)" project written in JAVA.)
 
-- "center" function on graph with 1,000 nodes.
-- "center" function on graph with 10,000 nodes.
-- "center" function on graph with 100,000 nodes.
-- "center" function on graph with 1,000,000 nodes.
-- "load" function on graph with 1,000 nodes.
-- "save" function on graph with 1,000 nodes.
-- "save" function on graph with 10,000 nodes.
-- "save" function on graph with 100,000 nodes.
-- "save" function on graph with 1,000,000 nodes.
+- "center" function on graph with 1,000 nodes (0.56s compared to a time greater than 5 minutes).
+- "center" function on graph with 10,000 nodes (0.434s compared to a time greater than 5 minutes).
+- "center" function on graph with 100,000 nodes (0.577s compared to a time greater than 5 minutes).
+- "center" function on graph with 1,000,000 nodes (5.621s compared to a time greater than 5 minutes).
+- "load" function on graph with 1,000 nodes (0.002s compared to 0.005s).
+- "save" function on graph with 1,000 nodes (0.020s compared to 0.058s).
+- "save" function on graph with 10,000 nodes (0.101s compared to 0.202s).
+- "save" function on graph with 100,000 nodes (1.06s compared to 1.9s).
+- "save" function on graph with 1,000,000 nodes (6.478s compared to 15.268s).
 
