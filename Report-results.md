@@ -6,6 +6,10 @@
 
 ![צ77777777](https://user-images.githubusercontent.com/93255163/147603860-8c1eab21-d390-443c-9cf7-7c0239a98db8.png)
 
+**Specifications of the computer on which the tests were performed:**
+
+![צילום JJJJJJJJJJJJJJJJJJ7](https://user-images.githubusercontent.com/93255163/147609264-739d677c-9e13-4c42-95d0-f503ae4a6f01.png)
+
 **Comparison:**
 
 According to the data shown in the tables above, it can be said that the project in Python (OOP_Ex3) has improved the efficiency of functions such as: shortest path and also TSP. On the other hand, it is clear that the "center" function in JAVA's project (OOP_Ex2) was more efficient.
