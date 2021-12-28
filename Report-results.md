@@ -6,7 +6,7 @@
 
 "OOP_Ex2" Link: https://github.com/AlinaZahozi/OOP_Ex2
 
-![צי4444444444](https://user-images.githubusercontent.com/93255163/147603611-b863b8b4-fb68-4320-aaf8-c3e11495a6fa.png)
+![צ77777777](https://user-images.githubusercontent.com/93255163/147603860-8c1eab21-d390-443c-9cf7-7c0239a98db8.png)
 
 **Comparison:**
 
@@ -14,7 +14,7 @@ According to the data shown in the tables above, it can be said that the project
 
 **What has improved?** (In relation to the "[OOP_Ex2](https://github.com/AlinaZahozi/OOP_Ex2)" project written in JAVA.)
 
-- p
+- 
 - pp
 - ppp
 
