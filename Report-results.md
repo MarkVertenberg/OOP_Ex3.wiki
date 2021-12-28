@@ -1,3 +1,13 @@
+**Illustrations:**
+
+**Illustration 1 - Screenshot of the main.py program (check1 function) that displays a graph with 4 vertices (no fixed locations, but as if randomly selected).**
+
+![unknoDDDDwn](https://user-images.githubusercontent.com/93255163/147609707-44b6c311-3aa4-4b32-8a4f-4c0c77df6828.png)
+
+**Illustration 2 - Screenshot of the Ex3_main program (check2 function) that displays a graph with 47 vertices**
+
+![RRRRRRRRRRRRRRR](https://user-images.githubusercontent.com/93255163/147609820-c1ec1544-6631-4160-b6f4-4930841a97f0.png)
+
 **Project Running Results (Python):**
 
 ![צ33333333333333333333333](https://user-images.githubusercontent.com/93255163/147602967-99e7814c-ea80-4755-ae82-e66ca310210a.png)
