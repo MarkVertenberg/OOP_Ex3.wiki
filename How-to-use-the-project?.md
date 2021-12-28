@@ -2,7 +2,7 @@
 
 1. Download The project.
 2. Run in class "main" the function "my_check".
-    <img width="198" alt="4n" src="https://user-images.githubusercontent.com/93255163/147608827-0088e23c-7658-4f40-a6a8-4e9a7808882e.png">
+ <img width="198" alt="4n" src="https://user-images.githubusercontent.com/93255163/147608827-0088e23c-7658-4f40-a6a8-4e9a7808882e.png">
 
 3. Then the following window will open:
 ![unknown](https://user-images.githubusercontent.com/93255163/147607892-d2ee1d74-6ec1-456f-91ea-fa0a90c47c09.png)
