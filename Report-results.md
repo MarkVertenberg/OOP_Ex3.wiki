@@ -4,8 +4,6 @@
 
 **Running results of the "[OOP_Ex2](https://github.com/AlinaZahozi/OOP_Ex2)" project (JAVA)**:
 
-"OOP_Ex2" Link: https://github.com/AlinaZahozi/OOP_Ex2
-
 ![צ77777777](https://user-images.githubusercontent.com/93255163/147603860-8c1eab21-d390-443c-9cf7-7c0239a98db8.png)
 
 **Comparison:**
